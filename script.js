@@ -325,7 +325,7 @@ const fuelMaterialsLegendary = [
 
 const sulphuricCoalMaterials = [
   { item: "ENCHANTED_SULPHUR", amount: 0.25 },
-  { item: "ENCHANTED_COAL", amount: 4 },
+  { item: "ENCHANTED_COAL", amount: 3 },
 ];
 
 function calculateFuelMaterials(config) {
